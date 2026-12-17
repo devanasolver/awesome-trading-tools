@@ -486,5 +486,13 @@
     "license": "Apache-2.0",
     "verified": "2026-10-18",
     "last_commit": "2026-10-13"
+  },
+  {
+    "repo": "Nyria-LLC/tradingview-webhook-trading-bot",
+    "category": "framework",
+    "description": "Self-hosted FastAPI bot that turns TradingView webhook alerts into stock and ETF orders at Alpaca, Tradier, tastytrade or Charles Schwab; dry run by default; needs your own broker keys (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-16",
+    "last_commit": "2026-12-09"
   }
 ]
