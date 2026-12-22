@@ -486,5 +486,13 @@
     "license": "Apache-2.0",
     "verified": "2026-10-18",
     "last_commit": "2026-10-13"
+  },
+  {
+    "repo": "photon-research/photondata",
+    "category": "data",
+    "description": "Download historical stock, ETF, and futures bars to local Parquet files and query them with DuckDB. Some providers require paid data or API keys. (by the author)",
+    "license": "MIT",
+    "verified": "2026-12-22",
+    "last_commit": "2026-12-18"
   }
 ]
