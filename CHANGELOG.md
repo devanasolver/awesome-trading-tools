@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add PhotonData to Market data and downloaders.
+
 ## 2026-10-18
 
 - First version: 61 verified repos in 9 categories.
