@@ -139,6 +139,7 @@ Full desktop, web or terminal platforms for analysis.
 
 Bots and tools that read or trade on-chain markets.
 
+- [BotShelfVampire/swaproute-mcp](https://github.com/BotShelfVampire/swaproute-mcp) ![stars](https://img.shields.io/github/stars/BotShelfVampire/swaproute-mcp?style=flat&label=%E2%98%85) - Non-custodial swap MCP server and CLI for AI agents and scripts on EVM chains, Solana, TON and Sui; returns quotes and unsigned transactions that the user's own wallet signs. Charges a disclosed 0.25% swap fee. (by the author) _(MIT)_
 - [BowTiedDevil/degenbot](https://github.com/BowTiedDevil/degenbot) ![stars](https://img.shields.io/github/stars/BowTiedDevil/degenbot?style=flat&label=%E2%98%85) - Building blocks for Uniswap (V2, V3, V4), Curve V1, Solidly V2, Balancer V2 & Aave V3 arbitrage. _(MIT)_
 
 ## How to choose
