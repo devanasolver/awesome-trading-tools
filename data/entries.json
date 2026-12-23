@@ -486,5 +486,13 @@
     "license": "Apache-2.0",
     "verified": "2026-10-18",
     "last_commit": "2026-10-13"
+  },
+  {
+    "repo": "BotShelfVampire/swaproute-mcp",
+    "category": "defi",
+    "description": "Non-custodial swap MCP server and CLI for AI agents and scripts on EVM chains, Solana, TON and Sui; returns quotes and unsigned transactions that the user's own wallet signs. Charges a disclosed 0.25% swap fee. (by the author)",
+    "license": "MIT",
+    "verified": "2026-12-23",
+    "last_commit": "2026-12-23"
   }
 ]
