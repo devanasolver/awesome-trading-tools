@@ -486,5 +486,13 @@
     "license": "Apache-2.0",
     "verified": "2026-10-18",
     "last_commit": "2026-10-13"
+  },
+  {
+    "repo": "sieblyio/kucoin-api",
+    "category": "exchange",
+    "description": "TypeScript and Node.js SDK for KuCoin spot and futures trading through REST and WebSockets; private requests need a KuCoin account and API keys.",
+    "license": "MIT",
+    "verified": "2026-12-31",
+    "last_commit": "2026-12-28"
   }
 ]
