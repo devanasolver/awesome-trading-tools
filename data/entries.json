@@ -486,5 +486,13 @@
     "license": "Apache-2.0",
     "verified": "2026-10-18",
     "last_commit": "2026-10-13"
+  },
+  {
+    "repo": "IslamBaraka90/bloodchart",
+    "category": "ta",
+    "description": "Browser charts with CSV import, 56 configurable indicators and bar-by-bar replay without an API key (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-31",
+    "last_commit": "2026-12-31"
   }
 ]
