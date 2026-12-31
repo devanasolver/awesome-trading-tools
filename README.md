@@ -98,6 +98,7 @@ Indicator libraries and charting.
 
 - [bukosabino/ta](https://github.com/bukosabino/ta) ![stars](https://img.shields.io/github/stars/bukosabino/ta?style=flat&label=%E2%98%85) - Technical Analysis Library using Pandas and Numpy. _(MIT)_
 - [cinar/indicator](https://github.com/cinar/indicator) ![stars](https://img.shields.io/github/stars/cinar/indicator?style=flat&label=%E2%98%85) - High-performance technical analysis indicators and backtesting framework in Go. _(AGPL-3.0)_
+- [IslamBaraka90/bloodchart](https://github.com/IslamBaraka90/bloodchart) ![stars](https://img.shields.io/github/stars/IslamBaraka90/bloodchart?style=flat&label=%E2%98%85) - Browser charts with CSV import, 56 configurable indicators and bar-by-bar replay without an API key (by the author). _(MIT)_
 - [TA-Lib/ta-lib](https://github.com/TA-Lib/ta-lib) ![stars](https://img.shields.io/github/stars/TA-Lib/ta-lib?style=flat&label=%E2%98%85) - Technical analysis library: indicators and candlestick patterns, batch and streaming, native in C, Rust, Java, C#. _(BSD-3-Clause)_
 - [TA-Lib/ta-lib-python](https://github.com/TA-Lib/ta-lib-python) ![stars](https://img.shields.io/github/stars/TA-Lib/ta-lib-python?style=flat&label=%E2%98%85) - Python wrapper for TA-Lib. _(BSD-2-Clause)_
 - [ta4j/ta4j](https://github.com/ta4j/ta4j) ![stars](https://img.shields.io/github/stars/ta4j/ta4j?style=flat&label=%E2%98%85) - A Java library for technical analysis. _(check repo)_
