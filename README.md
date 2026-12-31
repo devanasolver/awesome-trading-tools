@@ -78,6 +78,7 @@ Unified APIs for exchanges and brokers.
 - [JKorf/CryptoExchange.Net](https://github.com/JKorf/CryptoExchange.Net) ![stars](https://img.shields.io/github/stars/JKorf/CryptoExchange.Net?style=flat&label=%E2%98%85) - Base library for building clients for crypto exchange APIs in .NET. _(MIT)_
 - [pmxt-dev/pmxt](https://github.com/pmxt-dev/pmxt) ![stars](https://img.shields.io/github/stars/pmxt-dev/pmxt?style=flat&label=%E2%98%85) - CCXT for prediction markets. PMXT is a unified API for trading on Polymarket, Kalshi, and more. _(MIT)_
 - [sammchardy/python-binance](https://github.com/sammchardy/python-binance) ![stars](https://img.shields.io/github/stars/sammchardy/python-binance?style=flat&label=%E2%98%85) - Python wrapper for the Binance exchange REST and WebSocket APIs. _(MIT)_
+- [sieblyio/kucoin-api](https://github.com/sieblyio/kucoin-api) ![stars](https://img.shields.io/github/stars/sieblyio/kucoin-api?style=flat&label=%E2%98%85) - TypeScript and Node.js SDK for KuCoin spot and futures trading through REST and WebSockets; private requests need a KuCoin account and API keys. _(MIT)_
 - [tardis-dev/tardis-node](https://github.com/tardis-dev/tardis-node) ![stars](https://img.shields.io/github/stars/tardis-dev/tardis-node?style=flat&label=%E2%98%85) - Convenient access to tick-level real-time and historical cryptocurrency market data via Node.js. _(MPL-2.0)_
 
 ## Market data and downloaders
